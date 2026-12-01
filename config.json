@@ -1,7 +1,7 @@
 {
-  "izinliCihazlar":     
-  "b1872dc285189f38",
-  "5ba75de4e49d1369"
+  "izinliCihazlar": [
+    "b1872dc285189f38",
+    "5ba75de4e49d1369"
   ],
   "yasakliCihazlar": []
 }
